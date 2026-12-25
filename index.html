@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi Bhatarai — Cybersecurity, Cloud &amp; AI Governance Leader</title>
+  <meta name="description" content="Portfolio of Ravi Bhatarai — 15+ years in IT, cybersecurity architecture, cloud modernization, and enterprise AI governance." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-elevated: #111827;
+      --card: rgba(17, 24, 39, 0.72);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #22d3ee;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      --radius: 16px;
+    }
+
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-elevated: #ffffff;
+      --card: rgba(255, 255, 255, 0.88);
+      --border: rgba(15, 23, 42, 0.1);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #4f46e5;
+      --accent-2: #0891b2;
+      --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.18), transparent 38%),
+        radial-gradient(circle at 88% 8%, rgba(34, 211, 238, 0.14), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 1.05rem;
+    }
+
+    .brand span {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .theme-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.42rem 0.85rem;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 5.5rem 0 3.5rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.4rem;
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 5vw, 3.8rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      max-width: 18ch;
+      margin-bottom: 1.2rem;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 62ch;
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin-bottom: 2rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.72rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid var(--border);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+    }
+
+    /* Sections */
+    .section {
+      padding: 3.5rem 0;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.45rem;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 1.8rem;
+      max-width: 60ch;
+    }
+
+    /* Grid & Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .metric {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .metric-label {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .card ul {
+      padding-left: 1.15rem;
+      color: var(--muted);
+    }
+
+    .card li {
+      margin-bottom: 0.35rem;
+    }
+
+    /* Competency Filter */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .filter-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.42rem 0.95rem;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .tag {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.42rem 0.82rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+    }
+
+    .tag.hidden {
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0 3rem;
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        gap: 0.9rem;
+        font-size: 0.84rem;
+      }
+      .hide-mobile {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">Ravi <span>Bhatarai</span></a>
+      <nav class="nav-links">
+        <a href="#impact" class="hide-mobile">Highlights</a>
+        <a href="#competencies">Skills</a>
+        <a href="#credentials" class="hide-mobile">Credentials</a>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle color theme">Light mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero reveal">
+      <div class="eyebrow">Cybersecurity · Cloud Modernization · AI Governance</div>
+      <h1>Building resilient <span class="gradient-text">security &amp; cloud</span> architecture that scales.</h1>
+      <p>
+        IT and cybersecurity leader with 15+ years across enterprise infrastructure, security operations,
+        cloud modernization, and executive governance—focused on turning complex architecture into measurable business outcomes.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/ravibhatarai/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        <a class="btn btn-secondary" href="https://github.com/ravibhatarai" target="_blank" rel="noopener noreferrer">View GitHub</a>
+      </div>
+    </section>
+
+    <section id="impact" class="section reveal">
+      <h2 class="section-title">Executive Highlights</h2>
+      <p class="section-sub">Core areas of leadership across security, infrastructure, and governance.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="metric">15+ yrs</div>
+          <div class="metric-label">IT &amp; cybersecurity leadership spanning systems, networking, cloud, and executive advisory.</div>
+        </div>
+        <div class="card">
+          <div class="metric">AI &amp; Zero Trust</div>
+          <div class="metric-label">Policy-to-enforcement AI governance, identity modernization, and SIEM/EDR hardening.</div>
+        </div>
+        <div class="card">
+          <div class="metric">Cloud &amp; DR</div>
+          <div class="metric-label">Virtualized data-center design, Azure modernization, and business-continuity architecture.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencies" class="section reveal">
+      <h2 class="section-title">Core Competencies</h2>
+      <p class="section-sub">Filter technologies and domains by focus area.</p>
+      <div class="filter-bar" role="tablist" aria-label="Skill categories">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="security" type="button">Security</button>
+        <button class="filter-btn" data-filter="identity" type="button">Identity</button>
+        <button class="filter-btn" data-filter="cloud" type="button">Cloud &amp; Infra</button>
+        <button class="filter-btn" data-filter="ai" type="button">AI &amp; Governance</button>
+      </div>
+      <div class="skill-tags" id="skillTags">
+        <span class="tag" data-cat="security">Incident Response</span>
+        <span class="tag" data-cat="security">Vulnerability &amp; Patch Mgmt</span>
+        <span class="tag" data-cat="security">CrowdStrike Falcon / NG-SIEM</span>
+        <span class="tag" data-cat="security">Microsoft Defender XDR</span>
+        <span class="tag" data-cat="security">Mimecast (DMARC/DKIM/SPF)</span>
+        <span class="tag" data-cat="security">CIS Critical Security Controls</span>
+        <span class="tag" data-cat="security">DLP &amp; Secure Web Gateway</span>
+        <span class="tag" data-cat="security">DR / Business Continuity</span>
+        <span class="tag" data-cat="identity">Microsoft Entra ID</span>
+        <span class="tag" data-cat="identity">SSO / Federation</span>
+        <span class="tag" data-cat="identity">Conditional Access</span>
+        <span class="tag" data-cat="identity">Windows Hello for Business</span>
+        <span class="tag" data-cat="identity">Cisco Duo MFA</span>
+        <span class="tag" data-cat="cloud">Microsoft Azure</span>
+        <span class="tag" data-cat="cloud">Microsoft 365 &amp; Exchange</span>
+        <span class="tag" data-cat="cloud">SharePoint Online</span>
+        <span class="tag" data-cat="cloud">Intune / Jamf / ABM</span>
+        <span class="tag" data-cat="cloud">VMware vSphere &amp; Veeam</span>
+        <span class="tag" data-cat="cloud">Palo Alto Networks</span>
+        <span class="tag" data-cat="ai">AI Governance &amp; AUP</span>
+        <span class="tag" data-cat="ai">Shadow-AI Controls</span>
+        <span class="tag" data-cat="ai">Microsoft 365 Copilot</span>
+        <span class="tag" data-cat="ai">Copilot Studio</span>
+        <span class="tag" data-cat="ai">ChatGPT Enterprise &amp; Claude</span>
+      </div>
+    </section>
+
+    <section id="credentials" class="section reveal">
+      <h2 class="section-title">Education &amp; Recognition</h2>
+      <p class="section-sub">Executive education, certifications, and industry honors.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Executive Education &amp; Honors</h3>
+          <ul>
+            <li>Wharton Chief Technology Officer (CTO) Program (2026)</li>
+            <li>Chicago CISO of the Year Nominee (2025)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>CISSP (Certified Information Systems Security Professional)</li>
+            <li>Multiple Microsoft Certifications (Security, Cloud &amp; M365)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ravi Bhatarai</span>
+      <div>
+        <a href="https://www.linkedin.com/in/ravibhatarai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/ravibhatarai" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const themeToggle = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme === "light" || savedTheme === "dark") {
+      root.setAttribute("data-theme", savedTheme);
+      themeToggle.textContent = savedTheme === "dark" ? "Light mode" : "Dark mode";
+    }
+
+    themeToggle.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+      themeToggle.textContent = next === "dark" ? "Light mode" : "Dark mode";
+    });
+
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const tags = document.querySelectorAll("#skillTags .tag");
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        tags.forEach((tag) => {
+          tag.classList.toggle("hidden", filter !== "all" && tag.dataset.cat !== filter);
+        });
+      });
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
